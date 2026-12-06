@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/strip-ansi",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "main": "./strip-ansi.mjs",
   "type": "module",
   "author": {
